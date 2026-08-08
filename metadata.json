@@ -1,0 +1,8 @@
+{
+  "name": "Remix Tour Accountant",
+  "description": "Tour funds and expense tracker for tour accountants to manage member payments, cash and bank account balances, and expenditures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
